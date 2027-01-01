@@ -1,0 +1,354 @@
+%% references.bib -- Bibliography for draft-niknejad-brp-bilateral-root-pinning-00
+%%
+%% Convention: each entry includes a `note` field marking provenance:
+%%   [on disk: raw/assets/<filename>]  -- file acquired and present
+%%   [WANTED -- <reason>]              -- not yet acquired
+%%
+%% Citation corrections applied per Zurvan verification 2026-05-21:
+%%   1. FROST: draft-irtf-cfrg-frost -> RFC 9591
+%%   2. hybrid-signature-spec -> spectrums-07 (terminology) + lamps composite-sigs-14 (encoding)
+%%   3. SCITT: updated to -22 (expired 2026-04-13)
+%%   4. PQXDH: author correction to Kret & Schmidt
+%%   5. RFC 9162: status Experimental (not Standards Track)
+%%   6. RFC 8174: status BCP 14 (not Informational)
+%%   7. Holochain warrants: informal prior art via GitHub issue
+%%
+
+%% ============================================================
+%% NORMATIVE REFERENCES
+%% ============================================================
+
+@misc{RFC2119,
+  author       = {S. Bradner},
+  title        = {{Key words for use in RFCs to Indicate Requirement Levels}},
+  howpublished = {RFC 2119, BCP 14},
+  month        = mar,
+  year         = {1997},
+  publisher    = {IETF},
+  url          = {https://www.rfc-editor.org/rfc/rfc2119},
+  note         = {[WANTED -- standard boilerplate reference; not separately acquired]}
+}
+
+@misc{RFC8174,
+  author       = {B. Leiba},
+  title        = {{Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words}},
+  howpublished = {RFC 8174, BCP 14},
+  month        = may,
+  year         = {2017},
+  publisher    = {IETF},
+  url          = {https://www.rfc-editor.org/rfc/rfc8174},
+  note         = {[on disk: raw/assets/rfc-8174-rfc2119-keywords.txt]}
+}
+
+@misc{RFC9052,
+  author       = {J. Schaad},
+  title        = {{CBOR Object Signing and Encryption (COSE): Structures and Process}},
+  howpublished = {RFC 9052, STD 96, Internet Standard},
+  month        = aug,
+  year         = {2022},
+  publisher    = {IETF},
+  url          = {https://www.rfc-editor.org/rfc/rfc9052},
+  note         = {[on disk: raw/assets/rfc-9052-cose-structures.txt]}
+}
+
+@misc{RFC8949,
+  author       = {C. Bormann and P. Hoffman},
+  title        = {{Concise Binary Object Representation (CBOR)}},
+  howpublished = {RFC 8949, STD 94, Internet Standard},
+  month        = dec,
+  year         = {2020},
+  publisher    = {IETF},
+  url          = {https://www.rfc-editor.org/rfc/rfc8949},
+  note         = {[on disk: raw/assets/rfc-8949-cbor.txt]}
+}
+
+@misc{RFC8610,
+  author       = {H. Birkholz and C. Vigano and C. Bormann},
+  title        = {{Concise Data Definition Language (CDDL): A Notational Convention to Express Concise Binary Object Representation (CBOR) and JSON Data Structures}},
+  howpublished = {RFC 8610, Proposed Standard},
+  month        = jun,
+  year         = {2019},
+  publisher    = {IETF},
+  url          = {https://www.rfc-editor.org/rfc/rfc8610},
+  note         = {[on disk: raw/assets/rfc-8610-cddl.txt]}
+}
+
+@misc{RFC9162,
+  author       = {B. Laurie and E. Messeri and R. Stradling},
+  title        = {{Certificate Transparency Version 2.0}},
+  howpublished = {RFC 9162, Experimental},
+  month        = dec,
+  year         = {2021},
+  publisher    = {IETF},
+  note         = {Status is Experimental, not Standards Track. RFC 6962 remains the
+                  production-deployed CT specification. [on disk: raw/assets/rfc-9162-ct-v2.txt]}
+}
+
+@misc{RFC6962,
+  author       = {B. Laurie and A. Langley and E. Kasper},
+  title        = {{Certificate Transparency}},
+  howpublished = {RFC 6962, Experimental},
+  month        = jun,
+  year         = {2013},
+  publisher    = {IETF},
+  note         = {Production-deployed CT (Chrome, Let's Encrypt). Status is Experimental.
+                  [on disk: raw/assets/certificate-transparency-rfc-6962.txt]}
+}
+
+@misc{FIPS204,
+  author       = {{National Institute of Standards and Technology}},
+  title        = {{Module-Lattice-Based Digital Signature Standard (ML-DSA)}},
+  howpublished = {FIPS 204},
+  month        = aug,
+  year         = {2024},
+  url          = {https://doi.org/10.6028/NIST.FIPS.204},
+  note         = {Final standard. ML-DSA-65 is the target parameter set for BRP hybrid
+                  signatures. [on disk: raw/assets/nist-fips-204-ml-dsa-2024.pdf]}
+}
+
+@misc{I-D.ietf-scitt-architecture,
+  author       = {H. Birkholz and A. Delignat-Lavaud and C. Fournet and A. Deshpande and S. Lasker},
+  title        = {{An Architecture for Trustworthy and Transparent Digital Supply Chains}},
+  howpublished = {Internet-Draft draft-ietf-scitt-architecture-22},
+  month        = oct,
+  year         = {2025},
+  publisher    = {IETF},
+  url          = {https://datatracker.ietf.org/doc/draft-ietf-scitt-architecture/22/},
+  note         = {Intended Standards Track. Expired 13 April 2026; -23 refresh expected.
+                  [on disk: raw/assets/draft-ietf-scitt-architecture-22.txt]}
+}
+
+@misc{I-D.ietf-lamps-pq-composite-sigs,
+  author       = {M. Ounsworth and J. Gray and M. Pala and J. Klaassen and S. Giles},
+  title        = {{Composite ML-DSA for use in Internet PKI}},
+  howpublished = {Internet-Draft draft-ietf-lamps-pq-composite-sigs-14},
+  year         = {2025},
+  publisher    = {IETF},
+  url          = {https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-sigs/14/},
+  note         = {LAMPS WG. Concrete hybrid-encoding specification for composite ML-DSA
+                  signatures. Replaces the brief's misnamed draft-ietf-pquip-hybrid-signature-spec.
+                  [on disk: raw/assets/draft-ietf-lamps-pq-composite-sigs-14.txt]}
+}
+
+%% ============================================================
+%% INFORMATIVE REFERENCES
+%% ============================================================
+
+@misc{RFC9591,
+  author       = {C. Connolly and C. Komlo and I. Goldberg and C. A. Wood},
+  title        = {{The Flexible Round-Optimized Schnorr Threshold (FROST) Protocol for Two-Round Schnorr Signatures}},
+  howpublished = {RFC 9591, IRTF Informational},
+  month        = jun,
+  year         = {2024},
+  publisher    = {IRTF},
+  url          = {https://www.rfc-editor.org/rfc/rfc9591},
+  note         = {Replaces draft-irtf-cfrg-frost. Cited as application context (threshold
+                  key recovery). [on disk: raw/assets/rfc-9591-frost.txt]}
+}
+
+@misc{RFC9421,
+  author       = {A. Backman and J. Richer and M. Sporny},
+  title        = {{HTTP Message Signatures}},
+  howpublished = {RFC 9421, Proposed Standard},
+  month        = feb,
+  year         = {2024},
+  publisher    = {IETF},
+  url          = {https://www.rfc-editor.org/rfc/rfc9421},
+  note         = {[on disk: raw/assets/rfc-9421-http-message-signatures.txt]}
+}
+
+@misc{RFC9000,
+  author       = {J. Iyengar and M. Thomson},
+  title        = {{QUIC: A UDP-Based Multiplexed and Secure Transport}},
+  howpublished = {RFC 9000, Proposed Standard},
+  month        = may,
+  year         = {2021},
+  publisher    = {IETF},
+  url          = {https://www.rfc-editor.org/rfc/rfc9000},
+  note         = {Reference transport; not required for BRP. [on disk: raw/assets/rfc-9000-quic.txt]}
+}
+
+@misc{RFC9053,
+  author       = {J. Schaad},
+  title        = {{CBOR Object Signing and Encryption (COSE): Initial Algorithms}},
+  howpublished = {RFC 9053, Informational},
+  month        = aug,
+  year         = {2022},
+  publisher    = {IETF},
+  url          = {https://www.rfc-editor.org/rfc/rfc9053},
+  note         = {[on disk: raw/assets/rfc-9053-cose-algorithms.txt]}
+}
+
+@misc{RFC8392,
+  author       = {M. Jones and E. Wahlstroem and S. Erdtman and H. Tschofenig},
+  title        = {{CBOR Web Token (CWT)}},
+  howpublished = {RFC 8392, Proposed Standard},
+  month        = may,
+  year         = {2018},
+  publisher    = {IETF},
+  url          = {https://www.rfc-editor.org/rfc/rfc8392},
+  note         = {[on disk: raw/assets/rfc-8392-cwt.txt]}
+}
+
+@misc{RFC8555,
+  author       = {R. Barnes and J. Hoffman-Andrews and D. McCarney and J. Kasten},
+  title        = {{Automatic Certificate Management Environment (ACME)}},
+  howpublished = {RFC 8555, Proposed Standard},
+  month        = mar,
+  year         = {2019},
+  publisher    = {IETF},
+  url          = {https://www.rfc-editor.org/rfc/rfc8555},
+  note         = {[on disk: raw/assets/rfc-8555-acme.txt]}
+}
+
+@misc{RFC7322,
+  author       = {H. Flanagan and S. Ginoza},
+  title        = {{RFC Style Guide}},
+  howpublished = {RFC 7322, Informational},
+  month        = sep,
+  year         = {2014},
+  publisher    = {IETF},
+  url          = {https://www.rfc-editor.org/rfc/rfc7322},
+  note         = {[on disk: raw/assets/rfc-7322-rfc-style-guide.txt]}
+}
+
+@misc{NoiseFramework,
+  author       = {T. Perrin},
+  title        = {{The Noise Protocol Framework}},
+  howpublished = {Revision 34},
+  month        = jul,
+  year         = {2018},
+  url          = {https://noiseprotocol.org/noise.html},
+  note         = {Noise\_XX (initial) and Noise\_IK (reconnect) are canonical pattern names
+                  from \S7.5. [on disk: raw/assets/noise-protocol-framework-rev34.pdf]}
+}
+
+@misc{SignalX3DH,
+  author       = {M. Marlinspike and T. Perrin},
+  title        = {{The X3DH Key Agreement Protocol}},
+  howpublished = {Signal Whitepaper, Revision 1},
+  month        = nov,
+  year         = {2016},
+  url          = {https://signal.org/docs/specifications/x3dh/},
+  note         = {Bilateral key establishment; produces no durable artifact.
+                  [on disk: raw/assets/signal-x3dh-2016.pdf]}
+}
+
+@misc{SignalPQXDH,
+  author       = {E. Kret and R. Schmidt},
+  title        = {{The PQXDH Key Agreement Protocol}},
+  howpublished = {Signal Whitepaper, Revision 3},
+  month        = may,
+  year         = {2023},
+  url          = {https://signal.org/docs/specifications/pqxdh/},
+  note         = {Post-quantum key agreement; produces no durable artifact. Authors are
+                  Kret and Schmidt (NOT Marlinspike/Perrin). Last updated January 2024.
+                  [on disk: raw/assets/signal-pqxdh-2023.pdf]}
+}
+
+@misc{HolochainWarrants,
+  author       = {{Holochain contributors}},
+  title        = {{Holochain Warrants (v2)}},
+  howpublished = {GitHub issue holochain/holochain\#5370},
+  year         = {2024},
+  url          = {https://github.com/holochain/holochain/issues/5370},
+  note         = {Informal prior art. No formal HIP/RFC exists. Warrant is a unilateral
+                  capability grant, not a mutual receipt.
+                  [on disk: raw/assets/holochain-hdk-warrant-docs.html]}
+}
+
+@misc{I-D.ietf-pquip-hybrid-signature-spectrums,
+  author       = {N. Bindel and B. Hale and C. Connolly and F. Driscoll},
+  title        = {{Hybrid Signature Spectrums}},
+  howpublished = {Internet-Draft draft-ietf-pquip-hybrid-signature-spectrums-07},
+  month        = jun,
+  year         = {2025},
+  publisher    = {IETF},
+  url          = {https://datatracker.ietf.org/doc/draft-ietf-pquip-hybrid-signature-spectrums/07/},
+  note         = {PQUIP WG. Terminology and classification of hybrid-signature design
+                  properties; does NOT specify a concrete encoding. Used for terminology
+                  only. [on disk: raw/assets/draft-ietf-pquip-hybrid-signature-spectrums-07.txt]}
+}
+
+@misc{I-D.ietf-keytrans-protocol,
+  author       = {B. McMillion and F. Linker},
+  title        = {{Key Transparency Protocol}},
+  howpublished = {Internet-Draft draft-ietf-keytrans-protocol-04},
+  month        = apr,
+  year         = {2026},
+  publisher    = {IETF},
+  url          = {https://datatracker.ietf.org/doc/draft-ietf-keytrans-protocol/04/},
+  note         = {Standards Track intended. Centralized key-transparency for messaging;
+                  a Service is normatively required. Closest IETF work to BRP outside SCITT.
+                  [on disk: raw/assets/draft-ietf-keytrans-protocol-04.txt]}
+}
+
+@misc{I-D.ietf-keytrans-architecture,
+  author       = {B. McMillion},
+  title        = {{Key Transparency Architecture}},
+  howpublished = {Internet-Draft draft-ietf-keytrans-architecture-08},
+  year         = {2026},
+  publisher    = {IETF},
+  url          = {https://datatracker.ietf.org/doc/draft-ietf-keytrans-architecture/08/},
+  note         = {Informational intended. Companion to keytrans-protocol.
+                  [on disk: raw/assets/draft-ietf-keytrans-architecture-08.txt]}
+}
+
+@misc{I-D.ietf-cose-hash-envelope,
+  author       = {O. Steele and S. Lasker and H. Birkholz},
+  title        = {{COSE Hash Envelope}},
+  howpublished = {Internet-Draft draft-ietf-cose-hash-envelope-10},
+  month        = nov,
+  year         = {2025},
+  publisher    = {IETF},
+  url          = {https://datatracker.ietf.org/doc/draft-ietf-cose-hash-envelope/10/},
+  note         = {Standards Track intended; in IETF Last Call as of October 2025.
+                  Hash-envelope pattern highly relevant to BRP pin-entry encoding.
+                  [on disk: raw/assets/draft-ietf-cose-hash-envelope-10.txt]}
+}
+
+@inproceedings{CONIKS,
+  author       = {M. S. Melara and A. Blankstein and J. Bonneau and E. W. Felten and M. J. Freedman},
+  title        = {{CONIKS: Bringing Key Transparency to End Users}},
+  booktitle    = {Proceedings of the 24th USENIX Security Symposium},
+  year         = {2015},
+  publisher    = {USENIX Association},
+  url          = {https://www.usenix.org/system/files/conference/usenixsecurity15/sec15-paper-melara.pdf},
+  note         = {Foundational prior art for per-user key transparency and tamper-evident
+                  audit logs. [on disk: raw/assets/melara-et-al-2015-coniks.pdf]}
+}
+
+@misc{FIPS203,
+  author       = {{National Institute of Standards and Technology}},
+  title        = {{Module-Lattice-Based Key-Encapsulation Mechanism Standard (ML-KEM)}},
+  howpublished = {FIPS 203},
+  month        = aug,
+  year         = {2024},
+  url          = {https://doi.org/10.6028/NIST.FIPS.203},
+  note         = {Companion to FIPS 204. Context for PQ handshake options.
+                  [on disk: raw/assets/nist-fips-203-ml-kem-2024.pdf]}
+}
+
+@misc{ATProto,
+  author       = {{Bluesky PBLLC}},
+  title        = {{AT Protocol Repository Specification}},
+  howpublished = {atproto.com/specs/repository},
+  year         = {2024},
+  url          = {https://atproto.com/specs/repository},
+  note         = {Append-only personal ledger without cross-reference; cited in
+                  positioning sentence. [on disk: raw/assets/atproto-repository-spec.html
+                  -- Next.js SSR snapshot acquired 2026-05-21; abstract+lead are
+                  in HTML body; deeper sections are JS-hydrated and need
+                  archive.org snapshot for citation depth in -01.]}
+}
+
+@misc{BON-Social-Immutability,
+  author       = {P. Niknejad},
+  title        = {{Social Immutability: Density Effect Proofs}},
+  howpublished = {BON V-0-21/Proofs/Social-Immutability.md},
+  year         = {2026},
+  url          = {https://github.com/nicobao/BON/blob/main/V-0-21/Proofs/Social-Immutability.md},
+  note         = {Contains Theorem 1-n (Density Effect bound), Lemma 1 (Direct Detection),
+                  Lemma 2 (Cascade Propagation). Permalink to a git commit hash preferred
+                  for archival stability. [project-internal]}
+}
